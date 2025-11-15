@@ -1,0 +1,14 @@
+D:\проекты\C#-6\intellect-battle\bin\Debug\net9.0\intellect-battle.exe
+D:\проекты\C#-6\intellect-battle\bin\Debug\net9.0\intellect-battle.deps.json
+D:\проекты\C#-6\intellect-battle\bin\Debug\net9.0\intellect-battle.runtimeconfig.json
+D:\проекты\C#-6\intellect-battle\bin\Debug\net9.0\intellect-battle.dll
+D:\проекты\C#-6\intellect-battle\bin\Debug\net9.0\intellect-battle.pdb
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\intellect-battle.GeneratedMSBuildEditorConfig.editorconfig
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\intellect-battle.AssemblyInfoInputs.cache
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\intellect-battle.AssemblyInfo.cs
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\intellect-battle.csproj.CoreCompileInputs.cache
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\intellect-battle.dll
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\refint\intellect-battle.dll
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\intellect-battle.pdb
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\intellect-battle.genruntimeconfig.cache
+D:\проекты\C#-6\intellect-battle\obj\Debug\net9.0\ref\intellect-battle.dll
